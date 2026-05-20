@@ -4,3 +4,4 @@ veo_clips/
 frames-raw/
 *.png
 !assets/
+!assets/*.png
